@@ -52,7 +52,7 @@
   --background: oklch(96% 0.00215 17.2deg);
   --foreground: oklch(26% 0.0508 246deg);
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.147 0.004 49.3);
+  --card-foreground: oklch(26% 0.0508 246deg);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.147 0.004 49.3);
   --primary: oklch(71% 0.161 62.8deg);
